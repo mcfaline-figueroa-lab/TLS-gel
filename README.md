@@ -1,4 +1,4 @@
-# TLS_gel
+# TLS-gel
 
 Analysis code accompanying **[Supramolecular hydrogel viscoelasticity regulates in situ tertiary lymphoid neogenesis](https://doi.org/10.64898/2026.07.20.739456)**.
 
