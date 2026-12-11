@@ -1,9 +1,9 @@
-library(monocle3)        # CDS metadata, detect_genes(), fit_models(), coefficient_table()
-library(dplyr)           # Filtering, grouping, sorting, and combining tables
-library(ggplot2)         # Bar plot, formatting, and ggsave()
-library(stringr)         # str_wrap() and str_to_title()
-library(msigdbr)         # Retrieve MSigDB gene sets
-library(clusterProfiler) # GSEA()
+library(monocle3)        
+library(dplyr)           
+library(ggplot2)         
+library(stringr)         
+library(msigdbr)         
+library(clusterProfiler) 
 
 cds_neu <- readRDS("/Analysis/cds_neutrophils.RDS")
 
