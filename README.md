@@ -2,6 +2,8 @@
 
 Analysis code accompanying **[Supramolecular hydrogel viscoelasticity regulates in situ tertiary lymphoid neogenesis](https://doi.org/10.64898/2026.07.20.739456)**.
 
+<img width="1431" height="503" alt="Placeholder Scheme 1-01" src="https://github.com/user-attachments/assets/131d3d0f-839c-4065-a7e8-42ff330e51b6" />
+
 ## Overview
 
 This study investigates how the viscoelastic properties of injectable liposomal hydrogels regulate in situ formation of tertiary lymphoid structures (TLSs). We compared soft and stiff hydrogels delivering CCL21 and LIGHT at comparable rates. Soft hydrogels promoted infiltration and remodeling, progressing toward vascularized, B-cell-rich TLS-like tissue, whereas stiff hydrogels sustained a myeloid-dominant niche.
