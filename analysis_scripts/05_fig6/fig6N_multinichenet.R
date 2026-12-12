@@ -145,7 +145,11 @@ abundance_df_summarized = abundance_info$abundance_data %>%
   group_by(group_id, celltype_id) %>% 
   summarise(samples_present = sum((keep)))
 
-# Only keep cells who are present in 2 or more samples in a condition
+# Find cell types that are absent in 2 or more samples in a condition
+celltypes_absent_one_condition = abundance_df_summarized %>% 
+  filter(samples_present <= 1) %>% pull(celltype_id) %>% unique() 
+
+# Find cells that are present in 2 or more samples in a condition
 celltypes_present_one_condition = abundance_df_summarized %>% 
   filter(samples_present >= 2) %>% pull(celltype_id) %>% unique() 
 
