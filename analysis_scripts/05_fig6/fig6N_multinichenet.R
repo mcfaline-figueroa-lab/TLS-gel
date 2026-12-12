@@ -87,7 +87,7 @@ ligand_target_matrix = ligand_target_matrix[, lr_network$ligand %>% unique()]
 
 # Make SingleCellExperiment Object
 sce <- as.Seurat(cds, counts = "counts", data = NULL)
-sce <- NormalizeData(seu, assay = "originalexp", normalization.method = "LogNormalize", scale.factor = 10000, margin = 1, verbose = TRUE)
+sce <- NormalizeData(sce, assay = "originalexp", normalization.method = "LogNormalize", scale.factor = 10000, margin = 1, verbose = TRUE)
 sce <- as.SingleCellExperiment(sce)
 
 # Convert genes to their official gene symbols 
